@@ -207,7 +207,7 @@ Maven е изключително популярен в Java екосистем�
 
     <properties>
         <!-- Версия на Java, с която се компилира и на която ще работи кодът (заменя source и target) -->
-        <maven.compiler.release>17</maven.compiler.release>
+        <maven.compiler.release>25</maven.compiler.release>
         <!-- Кодиране на файловете, за да се четат правилно български букви -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Собствено свойство: версията на JUnit на едно място. Ползва се по-долу като ${junit.version} -->
